@@ -1,47 +1,40 @@
-# Defesa da Base
+# Base Defense
 
-Um jogo de gerenciamento e defesa de base onde o objetivo é construir estruturas, coletar recursos e sobreviver ao maior número possível de ondas de inimigos!
+A browser-based base-building and wave-defense strategy game built with vanilla HTML5, CSS3, and JavaScript.
 
-## 🎮 Sobre o Jogo
+## Overview
 
-Você começa com recursos limitados e deve expandir sua base construindo casas, coletores, muros e torres de defesa. A cada rodada, inimigos cada vez mais fortes tentarão invadir sua base. Equilibre a coleta de recursos e o fortalecimento das defesas para sobreviver.
+Start with limited resources and expand your settlement by building houses, resource collectors, defensive walls, and towers. Each round brings stronger enemy waves — balance resource gathering and defense upgrades to survive as long as possible.
 
-## 🏗️ Principais Funcionalidades
+## Key Features
 
-- Construção de diferentes estruturas: casas, coletor de madeira, pedreira, mina de ouro, torres de arqueiros, torres de magos, muros e portal de defesa.
-- Sistema de melhorias (upgrades) para estruturas.
-- Tipos variados de inimigos, incluindo chefes e inimigos com habilidades especiais (tanque, voador, rápido, regenerador, divisor).
-- Recursos: madeira, pedra, ouro e população.
-- Conquistas e pesquisas que aumentam seu poder.
-- Tutorial integrado, conquistas desbloqueáveis e habilidades especiais.
+- **Buildable structures:** Houses, lumber collectors, quarries, gold mines, archer towers, mage towers, walls, and a defense portal
+- **Upgrade system:** Level up structures to boost production and defense
+- **Enemy variety:** Bosses and specialized enemy types (tank, flying, fast, regenerating, splitter)
+- **Resource economy:** Wood, stone, gold, and population management
+- **Progression:** Built-in tutorial, unlockable achievements, research upgrades, and special abilities
 
-## 🔧 Como Executar
+## Quick Start
 
-1. Clone o repositório:
-   ```
+1. Clone the repository:
+   ```bash
    git clone https://github.com/deusbr/JogoDeGerenciamentoDeBase.git
+   cd JogoDeGerenciamentoDeBase
    ```
-2. Abra o arquivo `index.html` no seu navegador.
+2. Open `index.html` in any modern web browser (zero external build dependencies).
 
-Não é necessário instalar dependências externas, pois o jogo é feito todo em HTML, CSS e JavaScript puro.
+## Controls
 
-## 💡 Controles e Dicas
+- Click empty grid slots to construct buildings.
+- Click existing structures to upgrade them.
+- Manage resource collection and trigger unlocked special abilities from the side panel during enemy waves.
 
-- Clique em espaços vazios do campo para construir estruturas.
-- Clique em estruturas já construídas para realizar upgrades.
-- Colete recursos continuamente e fique de olho nas ondas de inimigos.
-- Use as habilidades especiais nos botões laterais quando destravadas.
+## Tech Stack
 
-## 🖥️ Tecnologias Utilizadas
+- **HTML5** — Game layout and UI containers
+- **CSS3** — Styling, animations, and responsive layout
+- **JavaScript** — Game loop, economy, wave spawning, and combat logic
 
-- JavaScript (lógica e engine do jogo)
-- HTML5 (estrutura da tela e elementos do jogo)
-- CSS3 (estilização, animações e responsividade)
+## Author
 
-## 🧑‍💻 Autor
-
-- [@deusbr](https://github.com/deusbr)
-
----
-
-Se divirta defendendo sua base e compartilhe sua pontuação!
+Emerson Almeida ([@deusbr](https://github.com/deusbr))
